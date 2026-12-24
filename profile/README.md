@@ -12,6 +12,17 @@ We build Joomla extensions for site owners and editors. Each project includes an
 
 <table>
 <tr>
+<td width="50%" valign="middle">
+  <a href="https://github.com/JoomTheme-Extensions/JTLoginMenu"><img src="https://raw.githubusercontent.com/JoomTheme-Extensions/JTLoginMenu/main/docs/images/jt-login-menu.svg" width="100%" alt="JT Login Menu"></a>
+</td>
+<td width="50%" valign="middle">
+  <p><strong><a href="https://github.com/JoomTheme-Extensions/JTLoginMenu">JT Login Menu</a></strong></p>
+  <p>Open a login dialog or side panel for guests. Give members an avatar menu with profile, custom links and logout.</p>
+  <p><a href="https://github.com/JoomTheme-Extensions/JTLoginMenu/releases/latest"><img src="https://img.shields.io/github/v/release/JoomTheme-Extensions/JTLoginMenu?label=release&amp;color=3161ce&amp;style=flat" alt="Latest release"></a> <img src="https://img.shields.io/github/downloads/JoomTheme-Extensions/JTLoginMenu/total?color=087b68&amp;style=flat" alt="Total downloads"></p>
+  <p><strong><a href="https://github.com/JoomTheme-Extensions/JTLoginMenu/releases/latest">Download</a></strong> · <a href="https://github.com/JoomTheme-Extensions/JTLoginMenu#installation">Setup</a> · <a href="https://github.com/JoomTheme-Extensions/JTLoginMenu/issues">Support</a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
   <a href="https://github.com/JoomTheme-Extensions/SmartCookieConsent"><img src="https://raw.githubusercontent.com/JoomTheme-Extensions/SmartCookieConsent/main/docs/images/smart-cookie-consent.png" width="100%" alt="Smart Cookie Consent"></a>
   <p><strong><a href="https://github.com/JoomTheme-Extensions/SmartCookieConsent">Smart Cookie Consent</a></strong></p>
