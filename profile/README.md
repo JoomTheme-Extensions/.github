@@ -12,10 +12,15 @@ We build Joomla extensions for site owners and editors. Each project includes an
 
 <table>
 <tr>
-<td width="50%" valign="middle">
-  <a href="https://github.com/JoomTheme-Extensions/JTLoginMenu"><img src="https://raw.githubusercontent.com/JoomTheme-Extensions/JTLoginMenu/main/docs/images/jt-login-menu.svg" width="100%" alt="JT Login Menu"></a>
+<td width="50%" valign="top">
+  <a href="https://github.com/JoomTheme-Extensions/JTSmartModal"><img src="https://raw.githubusercontent.com/JoomTheme-Extensions/JTSmartModal/main/docs/images/jt-smart-modal.svg" width="100%" alt="JT Smart Modal"></a>
+  <p><strong><a href="https://github.com/JoomTheme-Extensions/JTSmartModal">JT Smart Modal</a></strong></p>
+  <p>Schedule announcements and offers. Let visitors copy a coupon code or open a popup from a menu link.</p>
+  <p><a href="https://github.com/JoomTheme-Extensions/JTSmartModal/releases/latest"><img src="https://img.shields.io/github/v/release/JoomTheme-Extensions/JTSmartModal?label=release&amp;color=3161ce&amp;style=flat" alt="Latest release"></a> <img src="https://img.shields.io/github/downloads/JoomTheme-Extensions/JTSmartModal/total?color=087b68&amp;style=flat" alt="Total downloads"></p>
+  <p><strong><a href="https://github.com/JoomTheme-Extensions/JTSmartModal/releases/latest">Download</a></strong> · <a href="https://github.com/JoomTheme-Extensions/JTSmartModal#installation">Setup</a> · <a href="https://github.com/JoomTheme-Extensions/JTSmartModal/issues">Support</a></p>
 </td>
-<td width="50%" valign="middle">
+<td width="50%" valign="top">
+  <a href="https://github.com/JoomTheme-Extensions/JTLoginMenu"><img src="https://raw.githubusercontent.com/JoomTheme-Extensions/JTLoginMenu/main/docs/images/jt-login-menu.svg" width="100%" alt="JT Login Menu"></a>
   <p><strong><a href="https://github.com/JoomTheme-Extensions/JTLoginMenu">JT Login Menu</a></strong></p>
   <p>Open a login dialog or side panel for guests. Give members an avatar menu with profile, custom links and logout.</p>
   <p><a href="https://github.com/JoomTheme-Extensions/JTLoginMenu/releases/latest"><img src="https://img.shields.io/github/v/release/JoomTheme-Extensions/JTLoginMenu?label=release&amp;color=3161ce&amp;style=flat" alt="Latest release"></a> <img src="https://img.shields.io/github/downloads/JoomTheme-Extensions/JTLoginMenu/total?color=087b68&amp;style=flat" alt="Total downloads"></p>
