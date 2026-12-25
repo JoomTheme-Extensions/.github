@@ -12,6 +12,15 @@ We build Joomla extensions for site owners and editors. Each project includes an
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+  <a href="https://github.com/JoomTheme-Extensions/JTThemeDemo"><img src="https://raw.githubusercontent.com/JoomTheme-Extensions/JTThemeDemo/main/docs/images/jt-theme-demo.svg" width="100%" alt="JT Theme Demo"></a>
+  <p><strong><a href="https://github.com/JoomTheme-Extensions/JTThemeDemo">JT Theme Demo</a></strong></p>
+  <p>Publish a searchable template catalog with screenshot galleries and live previews at desktop, tablet and phone widths.</p>
+  <p><a href="https://github.com/JoomTheme-Extensions/JTThemeDemo/releases/latest"><img src="https://img.shields.io/github/v/release/JoomTheme-Extensions/JTThemeDemo?label=release&amp;color=3161ce&amp;style=flat" alt="Latest release"></a> <img src="https://img.shields.io/github/downloads/JoomTheme-Extensions/JTThemeDemo/total?color=087b68&amp;style=flat" alt="Total downloads"></p>
+  <p><strong><a href="https://github.com/JoomTheme-Extensions/JTThemeDemo/releases/latest">Download</a></strong> · <a href="https://github.com/JoomTheme-Extensions/JTThemeDemo#installation">Setup</a> · <a href="https://github.com/JoomTheme-Extensions/JTThemeDemo/issues">Support</a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
   <a href="https://github.com/JoomTheme-Extensions/JTSmartModal"><img src="https://raw.githubusercontent.com/JoomTheme-Extensions/JTSmartModal/main/docs/images/jt-smart-modal.svg" width="100%" alt="JT Smart Modal"></a>
   <p><strong><a href="https://github.com/JoomTheme-Extensions/JTSmartModal">JT Smart Modal</a></strong></p>
@@ -64,8 +73,8 @@ We build Joomla extensions for site owners and editors. Each project includes an
 ## Install in Joomla
 
 1. Select **Download** above and open **Assets** on the release page.
-2. Choose the ZIP whose name begins with `plg_`, `pkg_` or `mod_`. GitHub’s automatic source archives contain the repository files.
-3. Go to **System → Install → Extensions** in Joomla Administrator and upload the ZIP. Follow the project’s **Setup** guide to enable the plugin or publish the module.
+2. Choose the ZIP whose name begins with `com_`, `plg_`, `pkg_` or `mod_`. GitHub’s automatic source archives contain the repository files.
+3. Go to **System → Install → Extensions** in Joomla Administrator and upload the ZIP. Follow the project’s **Setup** guide to configure the component, enable the plugin or publish the module.
 
 ## Support and community
 
